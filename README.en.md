@@ -12,7 +12,9 @@ Free, no account needed, for Android 8 and up.
 
 <img src="bilder/hero-en.webp" width="100%" alt="Three phones showing lyrics, the home screen and a party in Vaseline Music">
 
-<img src="bilder/party-en.webp" width="100%" alt="One code, everyone listens: open a party, send six digits, and the same song plays at the same spot for everyone.">
+<img src="bilder/party-en.webp" width="100%" alt="One code, everyone listens: open a party, send the six characters, and the same song plays at the same spot for everyone.">
+
+<img src="bilder/watch-en.webp" width="100%" alt="Watch together, chat together: in a party, YouTube videos play for everyone at the same time, and in full screen the chat sits right beside them.">
 
 <img src="bilder/game-en.webp" width="100%" alt="Who picked it? Everyone secretly picks songs, then you guess. One phone is enough for the whole group.">
 
@@ -26,7 +28,7 @@ Free, no account needed, for Android 8 and up.
 
 | | |
 |:--|:--|
-| 🎉 **Party** | With a 6-digit code everyone hears the same thing at the same time. Guests can request songs and react with emojis. |
+| 🎉 **Party** | With a 6-character code everyone hears the same thing at the same time. Guests can request songs, write in the chat and react with emojis. Watch YouTube videos together, in full screen too. |
 | 🕵️ **Who picked it?** | The guessing game for 3 to 10 people on a single phone. Friends with iPhones can play too. |
 | 🎤 **Lyrics** | The app finds them by itself. If timings exist, the lyrics follow the music. |
 | 🏆 **Vaseline Wrapped** | Your minutes, top songs and top artists on any day of the year, also as a picture to share. |
@@ -74,11 +76,11 @@ Not yet. Friends with iPhones can still join the guessing game, because one phon
 <details>
 <summary><b>Do I need an account? What about my data?</b></summary>
 <br>
-You do not need an account. Favourites, playlists and statistics are stored on your phone. For search, lyrics, covers and music the app asks the respective services, such as iTunes, LRCLIB and YouTube. A party sends song details and names encrypted.
+You do not need an account. Favourites, playlists and statistics are stored on your phone. For search, lyrics, covers and music the app asks the respective services, such as iTunes, LRCLIB and YouTube. A party sends song details, names and chat messages encrypted.
 </details>
 
 ---
 
 <div align="center">
-<sub>Private project. Not affiliated with the skincare brand Vaseline, Unilever, YouTube or Google.<br>The songs and covers in the pictures are made up.</sub>
+<sub>Private project. Not affiliated with the skincare brand Vaseline, Unilever, YouTube or Google.<br>The songs and covers in the pictures are made up.<br>Video in the party picture: <a href="https://peach.blender.org">Big Buck Bunny</a>, © Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</sub>
 </div>

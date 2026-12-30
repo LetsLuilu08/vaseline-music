@@ -12,7 +12,9 @@ Kostenlos und ohne Konto, für Android ab Version 8.
 
 <img src="bilder/hero-de.webp" width="100%" alt="Drei Handys mit Songtext, Startseite und Party in Vaseline Music">
 
-<img src="bilder/party-de.webp" width="100%" alt="Ein Code, alle hören mit: Party öffnen, sechs Ziffern verschicken, und bei allen läuft derselbe Song an derselben Stelle.">
+<img src="bilder/party-de.webp" width="100%" alt="Ein Code, alle hören mit: Party öffnen, sechs Zeichen verschicken, und bei allen läuft derselbe Song an derselben Stelle.">
+
+<img src="bilder/watch-de.webp" width="100%" alt="Zusammen gucken und quatschen: YouTube-Videos laufen in der Party bei allen gleichzeitig, im Vollbild ist der Chat direkt daneben.">
 
 <img src="bilder/game-de.webp" width="100%" alt="Wer hat's ausgesucht? Alle suchen heimlich Songs aus, dann wird geraten. Ein Handy reicht für die ganze Runde.">
 
@@ -26,7 +28,7 @@ Kostenlos und ohne Konto, für Android ab Version 8.
 
 | | |
 |:--|:--|
-| 🎉 **Party** | Mit einem 6-stelligen Code hören alle gleichzeitig dasselbe. Gäste können sich Songs wünschen und mit Emojis reagieren. |
+| 🎉 **Party** | Mit einem 6-stelligen Code hören alle gleichzeitig dasselbe. Gäste können sich Songs wünschen, im Chat schreiben und mit Emojis reagieren. YouTube-Videos schaut ihr zusammen, auch im Vollbild. |
 | 🕵️ **Wer hat's ausgesucht?** | Das Ratespiel für 3 bis 10 Leute an einem einzigen Handy. Auch Freunde mit iPhone können mitspielen. |
 | 🎤 **Songtexte** | Die App sucht sie selbst. Gibt es Zeitangaben, läuft der Text zur Musik mit. |
 | 🏆 **Vaseline Wrapped** | Deine Minuten, Top-Songs und Top-Künstler an jedem Tag im Jahr, auch als Bild zum Teilen. |
@@ -74,11 +76,11 @@ Noch nicht. Beim Ratespiel können iPhone-Freunde trotzdem mitmachen, weil ein H
 <details>
 <summary><b>Brauche ich ein Konto? Was ist mit meinen Daten?</b></summary>
 <br>
-Du brauchst kein Konto. Favoriten, Playlists und Statistik liegen auf deinem Handy. Für Suche, Songtexte, Cover und Musik fragt die App die jeweiligen Dienste, zum Beispiel iTunes, LRCLIB und YouTube. Eine Party überträgt Songangaben und Namen verschlüsselt.
+Du brauchst kein Konto. Favoriten, Playlists und Statistik liegen auf deinem Handy. Für Suche, Songtexte, Cover und Musik fragt die App die jeweiligen Dienste, zum Beispiel iTunes, LRCLIB und YouTube. Eine Party überträgt Songangaben, Namen und Chatnachrichten verschlüsselt.
 </details>
 
 ---
 
 <div align="center">
-<sub>Privates Projekt. Nicht verbunden mit der Hautpflegemarke Vaseline, Unilever, YouTube oder Google.<br>Die Songs und Cover auf den Bildern sind erfunden.</sub>
+<sub>Privates Projekt. Nicht verbunden mit der Hautpflegemarke Vaseline, Unilever, YouTube oder Google.<br>Die Songs und Cover auf den Bildern sind erfunden.<br>Video auf dem Party-Bild: <a href="https://peach.blender.org">Big Buck Bunny</a>, © Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</sub>
 </div>
